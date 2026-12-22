@@ -1,0 +1,6 @@
+{
+  "name": "PinoyFormKit",
+  "description": "PRC & Civil Service Photo Resizer, GWA Calculator & PH Gov Tools 2027. Free 100% browser-based utilities for Philippine board exams, college students, and employees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
