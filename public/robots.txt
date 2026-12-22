@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pinoyformkit.examphotokit.workers.dev/sitemap.xml
